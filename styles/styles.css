@@ -1,0 +1,1037 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: Poppins;
+}
+
+header{
+    background-color: #4fa8d5;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    padding: 12px;
+    position: sticky;
+    top: 0;
+}
+
+main{
+    background-color: #85bcce;
+}
+
+footer{
+    background-color: #1a5f7a;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 100px 120px 40px;
+}
+
+/* HEADER */
+
+.logo{
+    height: 10vh;
+    width: auto;
+    grid-column: 1/2;
+}
+
+.titulo-header{
+    color:#e8f4f8;
+    font-weight: 500;
+    grid-column: 2/3;
+}
+
+.lista-nav{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    grid-column: 3/4;
+
+}
+
+.li-navegacion-header{
+    color: antiquewhite;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+.logo-racing-en-el-footer{
+    height:10vh;
+}
+
+.rrss{
+    height: 10vh;
+    width: auto;
+}
+
+.titulos-footer{
+    font-size: 1.7rem;
+    color: antiquewhite;
+    font-weight: 400;
+}
+
+.el-orgullo-de-avellaneda{
+    font-size: 1rem;
+    color: antiquewhite;
+    font-weight: 400;
+}
+
+.li-navegacion-footer{
+    list-style: none;
+    display: flex;
+    justify-content: baseline;
+    gap: 20px;
+}
+
+.derechos{
+    color: antiquewhite;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.caja-logoracing-y-tituloracingweb-footer{
+    display: flex;
+    justify-content: baseline;
+    align-items: center;
+    grid-column: 1/2;
+    grid-row: 1/2;
+    gap: 20px;
+    padding-left: 50px;
+    padding-top: 20px;
+}
+.el-orgullo-de-avellaneda-grid{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    padding-left: 50px;
+    padding-top: 20px;
+}
+
+.titulo-footer-seguinos-grid{
+    grid-column: 3/4;
+    grid-row: 1/2;
+    justify-self: right;
+    padding-right: 50px;
+    padding-top: 20px;
+    
+}
+
+.logos-redes-en-el-footer-grid{
+    grid-column: 3/4;
+    grid-row: 2/3;
+    justify-items: right;
+    padding-right: 50px;;
+}
+
+.derechos-grid{
+    grid-column: 2/3;
+    grid-row: 3/4;
+    justify-items: center;
+}
+/* INDEX */
+
+.main-index{
+    display: grid;
+    grid-template-columns:6,1fr ;
+    grid-template-rows: 2,200px;
+    align-items: center;
+    justify-items: center;
+    padding-bottom: 30px;
+}
+
+.titulo-index{
+    font-size: 2rem;
+    font-weight: 600;
+    padding: 10px;
+}
+
+.titulo-index-grid{
+    grid-row: 1/2;
+    grid-column: 1/4;
+}
+
+.parrafo-index-grid{
+    grid-row: 2/3;
+    grid-column: 1/4;
+}
+
+.parrafo-index{
+    font-size: 1rem;
+    background-color: #d6e9db;
+    height: auto;
+    width: 35vw;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.idolos{
+    height: 37vh;
+    width: auto;
+    padding-left: 0px;
+    padding-top: 0px;
+    border-radius: 15px;
+}
+
+.texto-idolos{
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 10px;
+}
+
+.caja-idolos{
+    background-color: #4fa8d5;
+    height: auto;
+    width: auto;
+    border-radius: 15px;
+    /* margin-top: 5px;
+    margin-bottom: 5px; */
+}
+
+.caja-maravilla{
+    grid-column: 4/5;
+    grid-row: 1/4;
+}
+
+.caja-martirena{
+    grid-column: 5/6;
+    grid-row: 1/4;
+}
+
+.caja-milito-y-mostaza{
+    grid-column: 6/7;
+    grid-row: 1/4;
+}
+
+.caja-costas{
+    grid-column: 4/5;
+    grid-row: 4/7;
+}
+
+.caja-licha{
+    grid-column: 5/6;
+    grid-row: 4/7;
+}
+
+.caja-rubenpaz{
+    grid-column: 6/7;
+    grid-row: 4/7;
+}
+
+/* NOTICIAS */
+
+.noticias-titulo{
+    color: #1a5f7a;
+    font-size: 2rem;
+    font-weight: 600;
+    text-decoration: underline;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.noticias-imagenes{
+    height: 30vh;
+    width: 28vw; 
+    border-radius: 15px;
+}
+
+.noticias-texto{
+    font-size: 1.15rem;
+    color: #1a5f7a;
+    font-weight: 500;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-bottom: 5px;
+}
+
+.noticias-subtexto{
+    font-size: 0.9rem;
+    font-weight: 400;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-bottom: 5px;
+}
+
+
+.caja-noticias{
+    background-color: #e1e4e2;
+    height: auto;
+    width: 28vw;
+    border-radius: 15px;
+    margin-bottom: 50px;
+    
+}
+
+.flex-caja-noticias{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+/* TIENDA */
+
+.titulo-tienda{
+    color: #1a5f7a;
+    font-size: 2rem;
+    font-weight: 600;
+    text-decoration: underline;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.productos-imagenes{
+    height: 40vh;
+    width: 20vw;
+    background-color: white;
+    border-top-left-radius: 15px ;
+    border-top-right-radius: 15px ;
+    grid-column: 1/3;
+    grid-row: 1/2;
+}
+
+.productos-texto{
+    font-size: 1rem;
+    color: #1a5f7a;
+    font-weight: 500;
+    padding-left: 10px;
+    grid-column: 1/3;
+    grid-row: 2/3;
+
+}
+
+.productos-subtexto{
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding-left: 10px;
+    grid-column: 1/2;
+    grid-row: 3/4 ;
+
+}
+
+.productos-precio{
+    font-size: 1rem;
+    font-weight: 700;
+    color: #369fd3;
+    padding-left: 10px;
+    grid-column: 1/2;
+    grid-row: 4/5;
+}
+
+.productos-carrito{
+    height: auto;
+    width: 4vw;
+    grid-column: 2/3;
+    grid-row: 3/5;
+    justify-self: right;
+    padding-right: 10px;
+    padding-bottom: 0
+}
+
+.caja-tienda{
+    height: auto;
+    width: 20vw;
+    background-color: #b7dfee;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 40vh, auto, auto, auto;
+}
+
+.flex-caja-tienda{
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 40px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+/* ENTRADAS */
+
+.main-entradas{
+}
+
+.titulo-entradas{
+    font-size: 2rem;
+    font-weight: 600;;
+    color: #369fd3;
+    text-decoration: underline;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.competicion{
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+.logos-de-clubes-entradas{
+    height: 12vh;
+    width: auto;
+}
+
+.nombre-clubes-entradas{
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.vs-entradas{
+    font-size: 1.8rem;
+    font-weight: 300;
+}
+
+.fecha-partido{
+    font-size: 0.9rem;
+    color: grey;
+    font-weight: 500;
+    justify-self: center;
+}
+
+.hora-partido{
+    font-size: 1.2rem;
+    color: #4fa8d5;
+    font-weight: 500;
+    justify-self: center;
+}
+
+.estadio-partido{
+    font-size: 0.9rem;
+    color: grey;
+    font-weight: 500;
+    justify-self: center;
+}
+
+.comprarentradas{
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: white;
+    background-color: #369fd3;
+    border-radius: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-bottom: 10px;
+}
+
+.caja-entradas{
+    width: 32vw;
+    border-radius: 15px;
+    background-color: white;
+    height: 50vh;
+    display: grid;
+    grid-template-columns: 3,1fr;
+    grid-template-rows: 60px, 60px, 60px, 60px, 60px;
+
+}
+
+.grid-competicion{
+    grid-column: 2/3;
+    grid-row: 1/2;
+    justify-self: center;
+}
+
+.grid-logo-racing-entradas{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    justify-self: center;
+}
+
+.vs-entradas{
+    grid-column: 2/3;
+    grid-row: 2/3;
+    justify-self: center;
+}
+
+.grid-logo-derecha-entradas{
+    grid-column: 3/4;
+    grid-row: 2/3;
+    justify-self: center;
+}
+
+.nombre-racing-entradas{
+    grid-column: 1/2;
+    grid-row: 3/4;
+    justify-self: center;
+}
+
+.nombre-derecha-entradas{
+    grid-column: 3/4;
+    grid-row: 3/4;
+    justify-self: center;
+}
+
+.grid-entradas-infodelpartido{
+    grid-column: 1/4;
+    grid-row: 4/5;
+    justify-self: center;
+
+}
+
+.flex-caja-entradas{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    padding-bottom: 80px;
+}
+
+/* CONTACTOS */
+
+.main-contactos{
+    height: 400px;
+    background-color: #fff;
+}
+
+.grid-contactos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 300px;
+}
+
+.titulo-contactos{
+    font-size: 2rem;
+    color: #1a5f7a;
+    font-weight: 600;
+    grid-column: 1/2;
+    grid-row: 1/2;
+    padding-left: 30px;
+    padding-top: 10px;
+}   
+
+.texto-contactos{
+    font-size: 1rem;
+    color: #1a5f7a;
+    font-weight: 500;
+    grid-column: 1/2;
+    grid-row: 2/3;
+    padding-left: 30px;
+}
+
+.logos-contactos{
+    height: 10vh;
+    width: auto;
+    padding-left: 30px;
+}
+
+.subtitulo-contactos{
+    font-size: 1.1rem;
+    color: #1a5f7a;
+    font-weight: 500;
+    padding-left: 100px;
+}
+
+.info-contactos{
+    color: #4fa8d5;
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding-left: 100px;
+}
+
+.elementos-de-contactos{
+    height: 33vh;
+    width: 18w;
+} 
+
+.label-del-formulario{
+    color: #1a5f7a;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.input-formulario{
+    width: auto;
+    border-radius: 5px;
+}
+
+.input-formulario:focus{
+    background-color: #b7dfee;
+    color: black;
+}
+
+.caja-form-contactos{
+    background-color: #bdb9c95d;
+    height: auto;
+    width: 45vw;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 2,1fr;
+    grid-template-rows: 4,60px;
+    padding: 10px;
+    gap: 10px;
+    grid-column: 2/3;
+    grid-row: 1/9;
+    justify-self: center;
+    margin-right: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.logo-ubi{
+    grid-column: 1/2;
+    grid-row: 3/5;
+}
+
+.subtitulo-ubi{
+    grid-column: 1/2;
+    grid-row: 3/4;
+}
+
+.info-ubi{
+    grid-column: 1/2;
+    grid-row: 4/5;
+}
+
+.logo-tel{
+    grid-column: 1/2;
+    grid-row: 5/7;
+}
+
+.subtitulo-tel{
+    grid-column: 1/2;
+    grid-row: 5/6;
+}
+
+.info-tel{
+    grid-column: 1/2;
+    grid-row: 6/7;
+}
+
+.logo-mail{
+    grid-column: 1/2;
+    grid-row: 7/9;
+}
+
+.subtitulo-mail{
+    grid-column: 1/2;
+    grid-row: 7/8;
+}
+
+.info-mail{
+    grid-column: 1/2;
+    grid-row: 8/9;
+}
+
+.submit-button{
+    background-color: #369fd3;
+    color: white;
+    border-radius: 5px;
+    height: 5vh;
+}
+
+/* Media Queris */
+
+    /* Mobile */
+
+    @media (min-width:300px) and (max-width: 479px){
+        
+
+        /* HEADER */
+
+        header{
+            display: flex;
+            justify-content: space-evenly;
+            width: auto;
+            height: auto;
+        }
+
+        .lista-nav{
+            gap: 5px
+        }
+
+        .titulo-header{
+            display: none;
+        }   
+
+        .li-navegacion-header{
+            font-size: 0.8rem
+        }
+
+        /* FOOTER */
+
+        footer{
+            display: grid;
+            grid-template-rows: 3,auto;
+            grid-template-columns: 1fr 1fr
+        }
+
+        .el-orgullo-de-avellaneda{
+            display: none;
+            position: relative;
+        }
+
+        .titulos-footer{
+            display: none;
+            position: relative;
+        }
+
+        .derechos-grid{
+            grid-column: 1/3;
+            grid-row: 2/3;
+            justify-content: center;
+            align-self: center;
+        }
+
+        .logos-redes-en-el-footer-grid{
+            grid-column: 2/3;
+            grid-row: 1/2;
+            justify-content: space-evenly;
+            align-self: center;
+        }
+
+        .logo-racing-en-el-footer{
+            align-self: center;
+            justify-content: center;
+        }
+
+        
+
+        /* INDEX */
+
+        .main-index{
+            display: grid;
+            grid-template-columns: 2, 1fr;
+            grid-template-rows: 5, 500px;
+        }
+
+        .titulo-index-grid{
+            grid-column: 1/3;
+            grid-row: 1/2;
+        }
+
+        .titulo-index{
+            font-size: 1.5rem;
+        }
+
+        .parrafo-index-grid{
+            grid-column: 1/3;
+            grid-row: 2/3;
+        }
+
+        .caja-maravilla{
+            grid-column: 1/2;
+            grid-row: 3/4;
+        }
+
+        .caja-martirena{
+            grid-column: 2/3;
+            grid-row: 3/4;
+        }
+
+        .caja-milito-y-mostaza{
+            grid-column: 1/2;
+            grid-row: 4/5;
+        }
+
+        .caja-costas{
+            grid-column: 2/3;
+            grid-row: 4/5;
+        }
+
+        .caja-licha{
+            grid-column: 1/2;
+            grid-row: 5/6;
+        }
+
+        .caja-rubenpaz{
+            grid-column: 2/3;
+            grid-row: 5/6;
+        }
+
+        .caja-idolos{
+            width: auto;
+            gap: 5px
+        }
+
+        .parrafo-index{
+            width: auto ;
+            font-size: 0.9rem;
+            margin-bottom: 40px;
+        }
+
+        .idolos{
+            height: 30vh;
+            width: auto;
+        }
+
+        .texto-idolos{
+            font-size: 0.8rem;
+        }
+
+        /* NOTICIAS */
+
+    .flex-caja-noticias{
+        display: flex;
+        flex-flow: column;
+    }
+
+    .caja-noticias{
+        width: 90vw;
+        margin: 20px;
+    }
+
+    .noticias-imagenes{
+        width: 90vw;
+    }
+
+    /* TIENDA */
+
+    .flex-caja-tienda{
+        display: grid;
+        grid-template-columns: 2,1fr;
+        grid-template-rows: 2,auto;
+        gap: 20px;
+    }
+
+    .caja-tienda{
+        width: 40vw;
+        height: auto;
+    }
+
+    .productos-imagenes{
+        height: auto;
+        width: 100%;
+    }
+
+        .caja-cam-o{
+        grid-column: 1/2;
+        grid-row: 1/2;
+    }
+
+    .caja-cam-a{
+        grid-column: 2/3;
+        grid-row: 1/2;
+    }
+
+    .caja-buf{
+        grid-column: 1/2;
+        grid-row: 2/3;
+    }
+
+    .caja-gorra{
+        grid-column: 2/3;
+        grid-row: 2/3;
+    }
+
+/* ENTRADAS */
+
+    .flex-caja-entradas{
+        display: flex;
+        flex-flow: column;
+    }
+
+    .caja-entradas{
+        width: auto;
+        margin-left: 30px;
+        margin-right: 30px;
+        height: auto;
+    }
+
+    .competicion{
+        grid-column: 1/4;
+    }
+
+    .logos-de-clubes-entradas{
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    /* CONTACTOS */
+
+    .main-contactos{
+        height: 110vh;
+    }
+
+
+    .grid-contactos{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 8,auto;
+    }
+
+    .texto-contactos{
+        display: none;
+    }
+
+    .titulo-contactos{
+        grid-row: 1/2;
+        grid-column: 1/2;
+    }
+
+    .caja-form-contactos{
+        grid-row: 2/3;
+        grid-column: 1/2;
+        width: 80vw;
+        margin-top: 0;
+        margin-right: 0;
+    }
+
+    .label-del-formulario{
+        font-size: 0,5rem;
+    }
+}
+
+
+
+/* Tablet */
+
+@media (min-width: 480px) and (max-width: 960px){
+
+    /* HEADER */
+
+    header{
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .titulo-header{
+        display: none;
+    }
+
+    /* FOOTER */
+
+    .derechos-grid{
+        grid-column: 1/4;
+    }   
+
+    /* INDEX */
+
+    .main-index{
+        display: grid;
+        grid-template-columns: 3, 1fr;
+        grid-template-rows: 4, 500px;
+    }
+
+    .titulo-index-grid{
+        grid-column: 1/4;
+        grid-row: 1/2;
+    }
+
+    .parrafo-index{
+        font-size: 1rem
+    }
+
+    .parrafo-index-grid{
+        grid-column: 1/4;
+        grid-row: 2/3;
+    }
+
+    .caja-maravilla{
+        grid-column: 1/2;
+        grid-row: 3/4;
+    }
+
+    .caja-martirena{
+        grid-column: 2/3;
+        grid-row: 3/4;
+    }
+
+    .caja-milito-y-mostaza{
+        grid-column: 3/4;
+        grid-row: 3/4;
+    }
+
+    .caja-costas{
+        grid-column: 1/2;
+        grid-row: 4/5;
+    }
+
+    .caja-licha{
+        grid-column: 2/3;
+        grid-row: 4/5;
+    }
+
+    .caja-rubenpaz{
+        grid-column: 3/4;
+        grid-row: 4/5;
+    }
+
+
+
+    .parrafo-index{
+        width: auto;
+    }
+
+    /* NOTICIAS  */
+
+    .flex-caja-noticias{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .caja-noticias{
+        width: 90vw;
+        height: auto;
+    }
+
+    .noticias-imagenes{
+        width: 90vw;
+        height: auto;
+    }
+
+    /* TIENDA */
+
+    .flex-caja-tienda{
+        display: grid;
+        grid-template-columns: 2,1fr;
+        grid-template-rows: 2,200px;
+        gap: 20px;
+    }
+
+    .caja-cam-o{
+        grid-column: 1/2;
+        grid-row: 1/2;
+    }
+
+    .caja-cam-a{
+        grid-column: 2/3;
+        grid-row: 1/2;
+    }
+
+    .caja-buf{
+        grid-column: 1/2;
+        grid-row: 2/3;
+    }
+
+    .caja-gorra{
+        grid-column: 2/3;
+        grid-row: 2/3;
+    }
+
+    .productos-imagenes{
+        width: auto;
+    }
+
+    .caja-tienda{
+        width: auto;
+    }
+
+    .productos-carrito{
+        width: auto;
+        height: 5vh;
+    }
+
+    /* ENTRADAS */
+
+    .flex-caja-entradas{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .caja-entradas{
+        width: 70vw;
+        align-self: center;
+    }
+}

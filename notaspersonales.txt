@@ -1,0 +1,37 @@
+Página Web de Racing Club
+Home: La historia del club
+Tienda
+Entradas
+Noticias
+Contactos
+<h1>Racing Club Web</h1>
+<h2>La Academia</h2>
+<p>Racing Club es el club más grande de Argentina, el primer grande del país</p>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+    <footer>
+
+        <img class="logo-racing-en-el-footer" src="./assets/logos/logo-racing.png" alt="Logo de Racing">
+
+        <h2 class="titulo-footer">Racing Web</h2>
+
+        <h2 id="el-orgullo-de-avellaneda">El orgullo de Avellaneda desde 1903</h2>
+
+        <h2 class="titulo-footer">Seguinos</h2>
+
+        <nav>
+            <ul>
+                <li>
+                    <a href="https://www.instagram.com/racingclub/?hl=es-la" target="_blank"> 
+                        <img class="rrss" src="./assets/logos/instagram.png" alt="Instagram de Racing" >
+                    </a>
+                </li>
+                <li>
+                    <a href="https://x.com/RacingClub" target="_blank"> 
+                        <img class="rrss" src="./assets/logos/x.png" alt="X de Racing" >
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <h4 >© 2026 Racing Club de Avellaneda. Todos los derechos reservados.</h4>
+    </footer>
