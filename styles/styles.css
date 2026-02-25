@@ -53,6 +53,7 @@ footer {
     justify-content: space-around;
     gap: 30px;
     grid-column: 3/4;
+    padding-left: 0;
 
 }
 
@@ -669,7 +670,9 @@ footer {
     }
 
     .lista-nav {
-        gap: 5px
+        gap: 5px;
+        padding-left: 0;
+        margin-bottom: 0;
     }
 
     .titulo-header {
