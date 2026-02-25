@@ -5,112 +5,130 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Racing Web - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 
 <body>
     <header>
+        <a href="./index.html">
+            <img class="logo" src="./assets/logos/logo-racing.png" alt="Logo de Racing Club">
+        </a>
 
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="./index.html"><img class="logo" src="./assets/logos/logo-racing.png" alt=""></a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+        <h1 class="titulo-header">Racing Web</h1>
 
-                <h1 class="titulo-header">Racing Web</h1>
-
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="./pages/noticias.html">Noticias</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="./pages/tienda.html">Tienda</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="./pages/entradas.html">Entradas</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="./pages/contactos.html">Contactos</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+        <nav>
+            <ul class="lista-nav">
+                <li>
+                    <a class="li-navegacion-header" href="./pages/noticias.html">Noticias</a>
+                </li>
+                <li>
+                    <a class="li-navegacion-header" href="./pages/tienda.html">Tienda</a>
+                </li>
+                <li>
+                    <a class="li-navegacion-header" href="./pages/entradas.html">Entradas</a>
+                </li>
+                <li>
+                    <a class="li-navegacion-header" href="./pages/contactos.html">Contactos</a>
+                </li>
+            </ul>
         </nav>
-
-        <!--         
-            <a href="./index.html">
-                <img class="logo" src="./assets/logos/logo-racing.png" alt="Logo de Racing Club">
-            </a>
-
-            <h1 class="titulo-header">Racing Web</h1>
-
-            <nav>
-                <ul class="lista-nav">
-                    <li>
-                        <a class="li-navegacion-header" href="./pages/noticias.html">Noticias</a>
-                    </li>
-                    <li>
-                        <a class="li-navegacion-header" href="./pages/tienda.html">Tienda</a>
-                    </li>
-                    <li>
-                        <a class="li-navegacion-header" href="./pages/entradas.html">Entradas</a>
-                    </li>
-                    <li>
-                        <a class="li-navegacion-header" href="./pages/contactos.html">Contactos</a>
-                    </li>
-                </ul>
-            </nav> -->
 
     </header>
 
-    <main class="main-index">
+    <main>
+        <section class="grid-index">
+            <div class="titulo-index-grid">
+                <h2 class="titulo-index">Racing Club de Avellaneda</h2>
+            </div>
 
-        <div class="titulo-index-grid">
-            <h2 class="titulo-index">Racing Club de Avellaneda</h2>
-        </div>
+            <div class="parrafo-index-grid">
+                <p class="parrafo-index">Fundado el 25 de marzo de 1903, Racing Club es uno de los clubes más
+                    prestigiosos
+                    de Argentina y América. Con una rica historia de títulos nacionales e internacionales, incluyendo la
+                    Copa Libertadores y la Copa Intercontinental, La Academia representa la pasión, el orgullo y la
+                    tradición del fútbol argentino. Nuestros colores celeste y blanco simbolizan la grandeza de un club
+                    que
+                    ha forjado leyendas y continúa inspirando a generaciones de hinchas alrededor del mundo. </p>
+            </div>
 
-        <div class="parrafo-index-grid">
-            <p class="parrafo-index">Fundado el 25 de marzo de 1903, Racing Club es uno de los clubes más prestigiosos
-                de Argentina y América. Con una rica historia de títulos nacionales e internacionales, incluyendo la
-                Copa Libertadores y la Copa Intercontinental, La Academia representa la pasión, el orgullo y la
-                tradición del fútbol argentino. Nuestros colores celeste y blanco simbolizan la grandeza de un club que
-                ha forjado leyendas y continúa inspirando a generaciones de hinchas alrededor del mundo. </p>
-        </div>
+            <div class="caja-idolos caja-maravilla">
+                <img class="idolos" src="./assets/images/maravilla-martinez-con-la-recopa.jpg"
+                    alt="Adrián Maravilla Martínez con la Recopa Sudamericana">
+                <h3 class="texto-idolos">"Maravilla" Martínez</h3>
+            </div>
 
-        <div class="caja-idolos caja-maravilla">
-            <img class="idolos" src="./assets/images/maravilla-martinez-con-la-recopa.jpg"
-                alt="Adrián Maravilla Martínez con la Recopa Sudamericana">
-            <h3 class="texto-idolos">"Maravilla" Martínez</h3>
-        </div>
+            <div class="caja-idolos caja-martirena">
+                <img class="idolos" src="./assets/images/martirena-llorando-con-la-camiseta-en-la-mano.jpg"
+                    alt="Martirena llorando con la camiseta en la mano">
+                <h3 class="texto-idolos">Gastón Martirena</h3>
+            </div>
 
-        <div class="caja-idolos caja-martirena">
-            <img class="idolos" src="./assets/images/martirena-llorando-con-la-camiseta-en-la-mano.jpg"
-                alt="Martirena llorando con la camiseta en la mano">
-            <h3 class="texto-idolos">Gastón Martirena</h3>
-        </div>
+            <div class="caja-idolos caja-milito-y-mostaza">
+                <img class="idolos" src="./assets/images/milito-y-mostaza-merlo.jpg" alt="Milito y Mostaza Merlo">
+                <h3 class="texto-idolos">Milito y Mostaza</h3>
+            </div>
 
-        <div class="caja-idolos caja-milito-y-mostaza">
-            <img class="idolos" src="./assets/images/milito-y-mostaza-merlo.jpg" alt="Milito y Mostaza Merlo">
-            <h3 class="texto-idolos">Milito y Mostaza</h3>
-        </div>
+            <div class="caja-idolos caja-costas">
+                <img class="idolos" src="./assets/images/gustavo-costas-y-humberto-maschio.jpg"
+                    alt="Costas y Humberto Maschio">
+                <h3 class="texto-idolos">Costas y Maschio</h3>
+            </div>
 
-        <div class="caja-idolos caja-costas">
-            <img class="idolos" src="./assets/images/gustavo-costas-y-humberto-maschio.jpg"
-                alt="Costas y Humberto Maschio">
-            <h3 class="texto-idolos">Costas y Maschio</h3>
-        </div>
+            <div class="caja-idolos caja-licha">
+                <img class="idolos" src="./assets/images/lisandro-lopez.jpg" alt="Lisandro López">
+                <h3 class="texto-idolos">Lisandro López</h3>
+            </div>
 
-        <div class="caja-idolos caja-licha">
-            <img class="idolos" src="./assets/images/lisandro-lopez.jpg" alt="Lisandro López">
-            <h3 class="texto-idolos">Lisandro López</h3>
-        </div>
+            <div class="caja-idolos caja-rubenpaz">
+                <img class="idolos" src="./assets/images/ruben-paz.jpg" alt="Rubén Paz">
+                <h3 class="texto-idolos">Rubén Paz</h3>
+            </div>
 
-        <div class="caja-idolos caja-rubenpaz">
-            <img class="idolos" src="./assets/images/ruben-paz.jpg" alt="Rubén Paz">
-            <h3 class="texto-idolos">Rubén Paz</h3>
+        </section>
+
+        <div id="carouselExampleFade" class="carousel slide carrousel-dark carousel-fade">
+            <div class="carousel-inner">
+                <div class="carousel-item">
+                    <img src="./assets/images/racing-campeon-libertadores.jpg" class="d-block carrusel-imagen"
+                        alt="Racing Campeón Libertadores">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Campeón Libertadores 1967</h5>
+                    </div>
+                </div>
+                <div class="carousel-item active">
+                    <img src="./assets/images/racing-campeon-intercontinental.png
+                    " class="d-block carrusel-imagen" alt="Racing Campeón Intercontinental">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Campeón Intercontinental 1967</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./assets/images/racing-campeon-sudamericana.jpg" class="d-block carrusel-imagen"
+                        alt="Racing Campeón Sudamericana">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Campeón Sudamericana 2024</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./assets/images/racing-campeon-recopa.jpg" class="d-block carrusel-imagen"
+                        alt="Racing Campeón Recopa">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Campeón Recopa Sudamericana 2024</h5>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
         </div>
 
     </main>
@@ -148,10 +166,39 @@
             </nav>
         </section>
 
+        <section class="logos-en-el-footer-grid-mobile">
+            <nav>
+                <ul class="li-navegacion-footer">
+                    <li>
+                        <a href="https://www.instagram.com/racingclub/?hl=es-la" target="_blank">
+                            <img class="rrss" src="./assets/logos/instagram.png" alt="Instagram de Racing">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://x.com/RacingClub" target="_blank">
+                            <img class="rrss" src="./assets/logos/x.png" alt="X de Racing">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./index.html">
+                            <img class="logo-racing-en-el-footer" src="./assets/logos/logo-racing.png"
+                                alt="Logo de Racing">
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+
+
+
         <section class="derechos-grid">
             <h2 class="derechos">© 2026 Racing Club de Avellaneda. Todos los derechos reservados.</h4>
         </section>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 </body>
 
 </html>
